@@ -1,0 +1,5 @@
+comparison,unit,n_a,n_b,estimate,welch_low,welch_high,bootstrap_low,bootstrap_high,p
+group 7 minus group 10,bp,404,336,0.614431,-4.39525,5.62411,-4.38126,5.47204,0.80978
+group 10 minus group 1,bp,336,217,6.68853,1.7849,11.5922,1.8282,11.5727,0.00759912
+"Spearman correlation, group and return",correlation,3557,,0.0601586,,,0.027868,0.0927911,0.00019998
+Slope across the ten groups,bp per group,3557,,0.69005,,,0.281345,1.08838,0.0009999

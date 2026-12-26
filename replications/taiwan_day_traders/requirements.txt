@@ -1,0 +1,10 @@
+numpy
+pandas
+matplotlib
+scipy
+pillow
+pyarrow
+nbformat
+nbclient
+ipykernel
+nbconvert

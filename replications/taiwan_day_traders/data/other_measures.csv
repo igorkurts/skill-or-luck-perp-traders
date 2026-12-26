@@ -1,0 +1,8 @@
+measure,entry_rule,accounts,winners_1,won_both,losers_who_won_2
+Own fees,1 day or more in both periods,10000,3319,1166,1925
+Taiwan's costs,1 day or more in both periods,10000,1639,359,1150
+Before fees,10 days or more in both periods,3557,1645,761,775
+Taiwan's costs,10 days or more in both periods,3557,315,38,242
+"Average daily return above zero, each day counted the same",10 days or more in both periods,3557,1522,665,716
+"The same, with Bitcoin's moves removed",10 days or more in both periods,3557,1508,639,741
+"Whole account, positions carried overnight included",10 days or more in both periods,3557,978,413,680

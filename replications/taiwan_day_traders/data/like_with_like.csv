@@ -1,0 +1,17 @@
+profit,compared_within,bands,cells,accounts_used,gap,low,high,p
+after fees,nothing,1,1,3557,0.10027,0.06754,0.13166,0.00025
+after fees,daily noise,10,10,3557,0.0878,0.05392,0.12103,0.00025
+after fees,days traded,10,10,3557,0.09843,0.06517,0.13025,0.00025
+after fees,fees paid,10,10,3557,0.0696,0.03671,0.10217,0.00025
+after fees,daily noise x days traded,8 x 4,32,3557,0.0838,0.04953,0.11775,0.00025
+after fees,daily noise x days traded x fees paid,5 x 4 x 5,97,3473,0.05275,0.01795,0.08636,0.0035
+after fees,daily noise x days traded x fees paid,4 x 3 x 3,36,3557,0.05703,0.02266,0.09098,0.00075
+after fees,daily noise x days traded x fees paid,8 x 5 x 5,182,3311,0.05009,0.01378,0.08366,0.0045
+before fees,nothing,1,1,3557,0.05728,0.02489,0.09004,0.00075
+before fees,daily noise,10,10,3557,0.05531,0.02311,0.08821,0.00225
+before fees,days traded,10,10,3557,0.05625,0.02429,0.08896,0.0005
+before fees,fees paid,10,10,3557,0.05339,0.02142,0.08591,0.00225
+before fees,daily noise x days traded,8 x 4,32,3557,0.05358,0.02136,0.08669,0.00125
+before fees,daily noise x days traded x fees paid,5 x 4 x 5,100,3557,0.052,0.01923,0.08525,0.00075
+before fees,daily noise x days traded x fees paid,4 x 3 x 3,36,3557,0.05098,0.0186,0.08384,0.0015
+before fees,daily noise x days traded x fees paid,8 x 5 x 5,199,3554,0.04903,0.01518,0.08265,0.004

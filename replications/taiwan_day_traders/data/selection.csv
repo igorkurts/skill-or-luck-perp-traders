@@ -1,0 +1,12 @@
+step,kind,category,accounts,reason
+1,kept,Active in the first period,224544,Day traded at least once from 18 Nov 2025 to 24 Apr 2026
+2,excluded,Fewer than 10 days of day trading,174695,The paper's minimum for ranking a trader
+2,kept,Met the minimum activity,49849,10 or more days of day trading in the first period
+3,excluded,More than 200 trades on an average day,3561,Takes out the fastest bots
+3,kept,Met the trading frequency limit,46288,At most 200 trades on an average day of day trading
+4,excluded,Already examined or already used,6560,Deliberate: accounts I had looked at in earlier research or used in the first version of this experiment
+4,excluded,Missing from my list of accounts,555,"Not deliberate: a gap in the list I drew from, found after the draw"
+4,kept,Eligible for an independent evaluation,39173,Could be drawn
+5,excluded,Not drawn,29173,Left out by the random draw
+5,kept,Final random sample,10000,"Simple random draw, the only random step"
+6,outcome,Still active in the second period,3557,"Follow-up outcome, not a selection step: 10 or more days of day trading from 25 Apr to 29 Sep 2026"

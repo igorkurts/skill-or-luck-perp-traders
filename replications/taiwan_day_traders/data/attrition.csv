@@ -1,0 +1,7 @@
+first_period,second_period,accounts,won_2
+lost,10 days or more,2468,616
+lost,no trades,2878,0
+lost,"traded, under 10 days",2038,665
+won,10 days or more,1089,381
+won,no trades,670,0
+won,"traded, under 10 days",857,330
